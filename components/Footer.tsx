@@ -82,6 +82,7 @@ export default function Footer() {
             <li><Link href="/projects">Projects</Link></li>
             <li><Link href="/blog">Mountain Home Blog</Link></li>
             <li><Link href="/contact">Contact Us</Link></li>
+            <li><Link href="/apply-to-work-with-us">Trades: Apply to Work With Us</Link></li>
           </ul>
         </div>
       </div>
