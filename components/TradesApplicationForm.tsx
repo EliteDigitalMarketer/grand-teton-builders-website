@@ -22,7 +22,6 @@ export default function TradesApplicationForm() {
           border: 'none',
           borderRadius: 8,
           display: 'block',
-          background: '#fff',
         }}
         id="inline-ErMMCDlkkA2HB9B6wbID"
         data-layout="{'id':'INLINE'}"

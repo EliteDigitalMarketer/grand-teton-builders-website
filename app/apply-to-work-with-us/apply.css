@@ -51,19 +51,13 @@
 .apply-contact-legal {
   font-size: 11px; letter-spacing: 0.08em; color: var(--text-light); margin-top: 8px;
 }
-.apply-form-wrap {
-  background: #fff;
-  border: 1px solid rgba(31,36,33,0.08);
-  box-shadow: 0 24px 60px -30px rgba(31,36,33,0.35);
-  padding: 8px;
-}
+.apply-form-wrap { min-width: 0; }
 @media (max-width: 1024px) {
   .apply-inner { grid-template-columns: 1fr; gap: 48px; }
   .apply-intro { position: static; }
 }
 @media (max-width: 768px) {
   .apply-hero { min-height: 70vh; }
-  .apply-form-wrap { padding: 0; border: none; box-shadow: none; }
 }
 @media (max-width: 520px) {
   .process-steps { grid-template-columns: 1fr; }
