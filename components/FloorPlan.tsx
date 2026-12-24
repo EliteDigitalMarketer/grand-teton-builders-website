@@ -14,8 +14,8 @@ const STORE = '#E2DCD0'
 const GARAGE = '#DCDDDA'
 
 const outside: { box: Box; fill: string; dashed?: boolean }[] = [
-  { box: [427, 137, 1094, 355], fill: '#CDBB98' },
-  { box: [1094, 137, 1463, 830], fill: '#E9E2D3', dashed: true },
+  { box: [427, 86, 1094, 355], fill: '#CDBB98' },
+  { box: [1094, 86, 1463, 830], fill: '#E9E2D3', dashed: true },
   { box: [84, 848, 245, 1010], fill: '#CDBB98' },
 ]
 
@@ -78,7 +78,7 @@ const fixtures: Box[] = [
   [93, 506, 155, 702], [1022, 370, 1083, 820], [812, 370, 1022, 420], [812, 520, 902, 764],
   [600, 503, 698, 664], [640, 1202, 700, 1466], [95, 1342, 230, 1415], [345, 1337, 388, 1600],
   [1187, 1224, 1451, 1266], [1280, 1388, 1440, 1460], [1274, 1477, 1451, 1575], [640, 977, 682, 1072],
-  [1299, 137, 1463, 301],
+  [1299, 359, 1463, 523],
 ]
 
 // Hinged doors: hinge, tip of the open leaf, tip when closed
@@ -127,9 +127,9 @@ const labels: Label[] = [
   { at: [1005, 1405], lines: ['Walk-in', 'closet'], small: true },
   { at: [969, 1528], lines: ['Mech.'], small: true },
   { at: [862, 1900], lines: ['Two-car garage'], size: '25′0″ × 24′6″' },
-  { at: [760, 246], lines: ['Covered', 'patio'], size: '240 sq ft' },
-  { at: [1279, 560], lines: ['Open patio'], size: '360 sq ft' },
-  { at: [1381, 219], lines: ['Hot', 'tub'], small: true },
+  { at: [760, 220], lines: ['Covered', 'patio'], size: '240 sq ft' },
+  { at: [1279, 676], lines: ['Open patio'], size: '360 sq ft' },
+  { at: [1381, 441], lines: ['Hot', 'tub'], small: true },
   { at: [165, 929], lines: ['Front', 'porch'], small: true },
 ]
 
@@ -180,7 +180,7 @@ function Details() {
       <rect x={650} y={1408} width={38} height={42} rx={6} />
       {/* Fireplace and hot tub */}
       <path d="M155 550L112 575V633L155 658" stroke={WALL} strokeWidth={5} />
-      <rect x={1310} y={148} width={142} height={142} rx={18} />
+      <rect x={1310} y={370} width={142} height={142} rx={18} />
     </g>
   )
 }
