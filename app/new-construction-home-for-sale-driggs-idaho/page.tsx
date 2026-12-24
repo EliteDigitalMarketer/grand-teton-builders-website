@@ -4,6 +4,7 @@ import Link from 'next/link'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import SchemaOrg from '@/components/SchemaOrg'
+import FloorPlan from '@/components/FloorPlan'
 import InfoPacketForm from '@/components/InfoPacketForm'
 import '../powder-chalet-info-packet/funnel.css'
 
@@ -436,6 +437,26 @@ export default function DriggsHomePage() {
               />
             </div>
           </div>
+        </section>
+
+        {/* FLOOR PLAN */}
+        <section
+          id="floor-plan"
+          style={{ background: '#fffdf8', padding: '96px 5vw' }}
+          aria-labelledby="floor-plan-heading"
+        >
+          <p className="section-eyebrow">Floor Plan</p>
+          <h2 className="section-title" id="floor-plan-heading">
+            Single-Level Living, Room by Room
+          </h2>
+          <p className="section-sub">
+            Everything is on one level, with the primary suite set apart from the two
+            guest bedrooms.
+          </p>
+          <FloorPlan />
+          <p style={{ fontSize: 13, color: 'var(--text-mid)' }}>
+            Simplified for illustration. Room sizes are approximate and may change.
+          </p>
         </section>
 
         {/* RENDERINGS GALLERY */}
