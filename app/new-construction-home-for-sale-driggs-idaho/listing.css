@@ -57,6 +57,13 @@ body:has(.hl) .nav-inquire:hover { background: var(--charcoal); color: #fff; }
 .hl-gallery img { display: block; width: 100%; height: auto; }
 .hl-gallery figcaption { margin-top: 12px; font-size: 15px; color: var(--slate); }
 
+.hl-rooms { margin-top: clamp(48px, 6vw, 96px); }
+.hl .hl-rooms img { aspect-ratio: 5 / 4; object-position: center; }
+.hl-note { margin-top: 28px; font-size: 14px; color: var(--slate); }
+.hl-progress img { aspect-ratio: 4 / 3; object-fit: cover; }
+.hl-progress figure:first-child { grid-column: 1 / -1; }
+.hl-progress figure:first-child img { aspect-ratio: 16 / 9; }
+
 .hl-features { list-style: none; columns: 2; column-gap: 6vw; margin-top: 44px; }
 .hl-features li { break-inside: avoid; padding: 15px 0; border-top: 1px solid var(--line); line-height: 1.5; }
 

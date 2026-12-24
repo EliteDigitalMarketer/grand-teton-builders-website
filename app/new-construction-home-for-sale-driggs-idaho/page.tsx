@@ -163,6 +163,57 @@ const features = [
   'Short-term rentals permitted',
 ]
 
+const interiors = [
+  {
+    src: '/powder-chalet/fireplace.jpg',
+    alt: 'Rendering of the great room fireplace with a timber mantel and bench, set between two windows',
+    caption: 'Great room fireplace',
+  },
+  {
+    src: '/powder-chalet/primary-bath.jpg',
+    alt: 'Rendering of the primary bath with a freestanding soaking tub and glass walk-in shower',
+    caption: 'Primary bath',
+  },
+  {
+    src: '/powder-chalet/pantry.jpg',
+    alt: 'Rendering looking from the walk-in pantry into the kitchen',
+    caption: 'Walk-in pantry',
+  },
+  {
+    src: '/powder-chalet/mudroom.jpg',
+    alt: 'Rendering of the laundry and mudroom with a bench, hooks and utility sink',
+    caption: 'Laundry and mudroom',
+  },
+]
+
+const progress = [
+  {
+    src: '/powder-chalet/progress-sunset-december-2026.jpg',
+    alt: 'The Powder Chalet under construction in the snow at sunset, seen from the garage side',
+    caption: 'Sunset on site, December 15, 2026',
+  },
+  {
+    src: '/powder-chalet/progress-fireplace-december-2026.jpg',
+    alt: 'Framed great room with the fireplace wall built between two windows',
+    caption: 'Fireplace wall in the great room, December 17, 2026',
+  },
+  {
+    src: '/powder-chalet/progress-kitchen-december-2026.jpg',
+    alt: 'Framed kitchen under the vaulted ceiling, with exposed beams and black-framed windows',
+    caption: 'Kitchen and vaulted ceiling, December 17, 2026',
+  },
+  {
+    src: '/powder-chalet/progress-patio-november-2026.jpg',
+    alt: 'Aerial view of the patio side of the home under construction, with mountains behind it',
+    caption: 'Patio side, November 25, 2026',
+  },
+  {
+    src: '/powder-chalet/progress-november-2026.jpg',
+    alt: 'Aerial view of the front and patio of the home under construction',
+    caption: 'Front and patio from above, November 25, 2026',
+  },
+]
+
 const renderings = [
   {
     src: '/powder-chalet-driggs-idaho-front-elevation-teton-backdrop-4-3.png',
@@ -389,6 +440,15 @@ export default function DriggsHomePage() {
               </div>
             </div>
           </div>
+          <div className="hl-gallery hl-rooms">
+            {interiors.map(({ src, alt, caption }) => (
+              <figure key={src}>
+                <Image src={src} alt={alt} width={1200} height={960} sizes="(max-width: 640px) 100vw, 50vw" loading="lazy" />
+                <figcaption>{caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+          <p className="hl-note">Interior images are renderings. Furniture and decor are not included.</p>
         </section>
 
         {/* FLOOR PLAN */}
@@ -420,6 +480,30 @@ export default function DriggsHomePage() {
                   width={1448}
                   height={1086}
                   sizes="(max-width: 640px) 100vw, 50vw"
+                  loading="lazy"
+                />
+                <figcaption>{caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+
+        {/* CONSTRUCTION PROGRESS */}
+        <section id="progress" aria-labelledby="progress-heading">
+          <h2 id="progress-heading">Under Construction Now</h2>
+          <p className="hl-lead">
+            Real photos from the site. Framing and windows are in, and completion is anticipated in
+            spring 2027.
+          </p>
+          <div className="hl-gallery hl-progress">
+            {progress.map(({ src, alt, caption }, i) => (
+              <figure key={src}>
+                <Image
+                  src={src}
+                  alt={alt}
+                  width={i === 0 ? 2000 : 1500}
+                  height={1125}
+                  sizes={i === 0 ? '100vw' : '(max-width: 640px) 100vw, 50vw'}
                   loading="lazy"
                 />
                 <figcaption>{caption}</figcaption>
