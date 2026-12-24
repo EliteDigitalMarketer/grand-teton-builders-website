@@ -122,15 +122,14 @@ const figures = [
   { label: 'Expected finish', value: 'Spring 2027' },
 ]
 
-// Names from the finishes brochure; chip colors matched to the renderings, except
-// Alabaster (SW 7008) and champagne bronze (the brand brass)
+// Names from the finishes brochure
 const finishes = [
-  { color: '#9e5e32', name: 'Saffron Cedar', use: 'LP SmartSide siding' },
-  { color: '#282728', name: 'Abyss Black', use: 'Board and batten' },
-  { color: '#CFC5B5', name: 'Flint Hills Lueders', use: 'Stone veneer' },
-  { color: '#EDEAE0', name: 'Alabaster', use: 'Walls and ceilings' },
-  { color: '#C89563', name: 'Caramel', use: 'Lower cabinets and island' },
-  { color: '#B08A4A', name: 'Champagne bronze', use: 'Kitchen faucet and hardware' },
+  { name: 'Saffron Cedar', use: 'LP SmartSide siding' },
+  { name: 'Abyss Black', use: 'Board and batten' },
+  { name: 'Flint Hills Lueders', use: 'Stone veneer' },
+  { name: 'Alabaster', use: 'Walls and ceilings' },
+  { name: 'Caramel', use: 'Lower cabinets and island' },
+  { name: 'Champagne bronze', use: 'Kitchen faucet and hardware' },
 ]
 
 const specs = [
@@ -395,17 +394,13 @@ export default function DriggsHomePage() {
                 and champagne bronze details throughout.
               </p>
               <ul>
-                {finishes.map(({ color, name, use }) => (
+                {finishes.map(({ name, use }) => (
                   <li key={name}>
-                    <span style={{ background: color }} aria-hidden="true" />
-                    <div>
-                      <b>{name}</b>
-                      {use}
-                    </div>
+                    <b>{name}</b>
+                    {use}
                   </li>
                 ))}
               </ul>
-              <p className="hl-note">Colors are approximate.</p>
             </div>
           </div>
         </section>
