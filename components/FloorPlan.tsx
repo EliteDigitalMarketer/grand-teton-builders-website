@@ -75,8 +75,8 @@ const glass: Box[] = [
 
 // Fireplace, counters, island, dining table, tubs, shower, vanities, hot tub
 const fixtures: Box[] = [
-  [93, 506, 155, 702], [1022, 370, 1083, 820], [812, 370, 1022, 420], [812, 520, 902, 764],
-  [600, 503, 698, 664], [640, 1202, 700, 1466], [95, 1342, 230, 1415], [345, 1337, 388, 1600],
+  [93, 506, 155, 702], [1022, 370, 1083, 820], [812, 370, 1022, 420], [812, 488, 902, 720],
+  [600, 523, 698, 684], [640, 1202, 700, 1466], [95, 1342, 230, 1415], [345, 1337, 388, 1600],
   [1187, 1224, 1451, 1266], [1280, 1388, 1440, 1460], [1274, 1477, 1451, 1575], [640, 977, 682, 1072],
   [1299, 359, 1463, 523],
 ]
@@ -104,16 +104,16 @@ const sinks: [x: number, y: number, rx: number, ry: number][] = [
 // Middle of the back of the tank, then the turn that points the bowl into the room
 const toilets: [x: number, y: number, turn: number][] = [[1138, 1573, 180], [134, 1595, 180], [846, 1019, 90]]
 
-const stools = [554, 607, 662, 717]
+const stools = [523, 577, 631, 685]
 const chairs: [number, number][] = [
-  [592, 535], [592, 584], [592, 633], [706, 535], [706, 584], [706, 633], [649, 495], [649, 672],
+  [592, 555], [592, 604], [592, 653], [706, 555], [706, 604], [706, 653], [649, 515], [649, 692],
 ]
 
 const labels: Label[] = [
   { at: [225, 205], lines: ['Office /', 'Bedroom 4'], size: '9′2″ × 9′7″' },
-  { at: [380, 590], lines: ['Great room'], size: '15′2″ × 17′0″' },
-  { at: [545, 585], tallAt: [650, 445], lines: ['Dining'], size: '10′0″ × 17′2″' },
-  { at: [960, 640], tallAt: [917, 470], lines: ['Kitchen'], size: '10′10″ × 17′2″' },
+  { at: [380, 604], lines: ['Great room'], size: '15′2″ × 17′0″' },
+  { at: [545, 604], tallAt: [650, 465], lines: ['Dining'], size: '10′0″ × 17′2″' },
+  { at: [960, 604], tallAt: [917, 454], lines: ['Kitchen'], size: '10′10″ × 17′2″' },
   { at: [445, 930], lines: ['Entry'], size: '13′5″ × 6′7″' },
   { at: [265, 1175], lines: ['Bedroom 2'], size: '14′7″ × 11′0″' },
   { at: [265, 1770], lines: ['Bedroom 1'], size: '12′5″ × 10′8″' },
@@ -203,11 +203,11 @@ function Details() {
       <circle cx={1362} cy={1526} r={8} fill="#FFFDF8" />
       <path d="M95 1342L230 1415M230 1342L95 1415" strokeWidth={2} />
       <circle cx={162} cy={1378} r={8} fill="#FFFDF8" />
-      {/* Kitchen sink, cooktop and refrigerator */}
-      <rect x={895} y={378} width={36} height={34} rx={6} />
-      <rect x={935} y={378} width={36} height={34} rx={6} />
-      <rect x={1028} y={532} width={49} height={84} />
-      {[[1041, 552], [1064, 552], [1041, 596], [1064, 596]].map(([x, y]) => <circle key={`${x},${y}`} cx={x} cy={y} r={8} />)}
+      {/* Island sink and range, centered on the fireplace (y = 604), then the refrigerator */}
+      <rect x={850} y={566} width={42} height={76} rx={6} />
+      <circle cx={871} cy={604} r={4} />
+      <rect x={1028} y={562} width={49} height={84} />
+      {[[1041, 582], [1064, 582], [1041, 626], [1064, 626]].map(([x, y]) => <circle key={`${x},${y}`} cx={x} cy={y} r={8} />)}
       <rect x={1014} y={728} width={69} height={84} rx={6} fill="#FFFDF8" />
       <path d="M1024 728V812" />
       {stools.map((y) => <path key={y} d={`M812 ${y - 16}A16 16 0 0 0 812 ${y + 16}`} fill="#FFFDF8" />)}
