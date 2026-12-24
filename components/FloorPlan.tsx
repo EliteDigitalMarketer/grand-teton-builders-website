@@ -126,12 +126,54 @@ const labels: Label[] = [
   { at: [794, 1296], tallAt: [794, 1334], lines: ['Laundry /', 'mudroom'], small: true },
   { at: [1005, 1405], lines: ['Walk-in', 'closet'], small: true },
   { at: [969, 1528], lines: ['Mech.'], small: true },
-  { at: [862, 1900], lines: ['Two-car garage'], size: '25′0″ × 24′6″' },
+  { at: [574, 1950], tallAt: [700, 1640], lines: ['Two-car garage'], size: '25′0″ × 24′6″' },
   { at: [760, 220], lines: ['Covered', 'patio'], size: '240 sq ft' },
   { at: [1279, 676], lines: ['Open patio'], size: '360 sq ft' },
   { at: [1381, 441], lines: ['Hot', 'tub'], small: true },
+  { at: [604, 1535], lines: ['Winter', 'sports', 'storage'], small: true },
+  { at: [850, 1745], tallAt: [1012, 1666], lines: ['Snowmobile'], small: true },
   { at: [165, 929], lines: ['Front', 'porch'], small: true },
 ]
+
+// Top views placed as on sheet A-101. Truck about 18.5 ft long, car about 14.3 ft.
+function Garage() {
+  const body = '#FFFDF8'
+  const window = '#C9D6D8'
+  return (
+    <g strokeLinejoin="round">
+      <rect x={520} y={1481} width={168} height={109} strokeDasharray="12 9" />
+      <rect x={877} y={1686} width={305} height={110} strokeDasharray="12 9" />
+      {/* Snowmobile, nose to the left: skis, track, body, windshield, seat */}
+      <path d="M892 1708H962M892 1774H962M930 1708V1774" strokeWidth={6} strokeLinecap="round" />
+      <rect x={1040} y={1724} width={128} height={34} rx={8} fill={window} />
+      <path d="M914 1741C920 1722 950 1714 985 1714L1040 1722V1760L985 1768C950 1768 920 1760 914 1741Z" fill={body} />
+      <path d="M988 1720Q972 1741 988 1762L1000 1758Q988 1741 1000 1724Z" fill={window} />
+      <path d="M1014 1704V1778" strokeWidth={5} strokeLinecap="round" />
+      <rect x={1024} y={1729} width={116} height={24} rx={10} fill={body} />
+      {/* Truck */}
+      <g transform="translate(640 1698)">
+        <path d="M6 168L-12 160V180L6 184M176 168L194 160V180L176 184" fill={body} />
+        <path d="M22 8Q91 -8 160 8Q178 14 178 44V492Q178 505 164 505H18Q4 505 4 492V44Q4 14 22 8Z" fill={body} />
+        <path d="M26 20L40 132M156 20L142 132" strokeWidth={2} />
+        <path d="M18 150Q91 116 164 150L150 196Q91 178 32 196Z" fill={window} />
+        <path d="M14 166L26 202V300L14 312ZM168 166L156 202V300L168 312Z" fill={window} />
+        <path d="M34 304H148L156 322H26Z" fill={window} />
+        <path d="M4 334H178" />
+        <path d="M18 346H164V490H18Z" />
+        <path d="M18 392H32V446H18M164 392H150V446H164" />
+      </g>
+      {/* Car */}
+      <g transform="translate(912 1824)">
+        <path d="M8 128L-8 122V138L8 143M168 128L184 122V138L168 143" fill={body} />
+        <path d="M34 8Q88 -8 142 8Q168 18 170 60V332Q168 374 142 382Q88 394 34 382Q8 374 6 332V60Q8 18 34 8Z" fill={body} />
+        <path d="M36 18L42 98M140 18L134 98" strokeWidth={2} />
+        <path d="M20 116Q88 82 156 116L142 158Q88 142 34 158Z" fill={window} />
+        <path d="M16 134L28 166V262L16 290ZM160 134L148 166V262L160 290Z" fill={window} />
+        <path d="M34 270Q88 282 142 270L154 312Q88 332 22 312Z" fill={window} />
+      </g>
+    </g>
+  )
+}
 
 function Details() {
   const ink = { fill: 'none', stroke: '#6E6B5C', strokeWidth: 3 }
@@ -178,6 +220,7 @@ function Details() {
         </g>
       ))}
       <rect x={650} y={1408} width={38} height={42} rx={6} />
+      <Garage />
       {/* Fireplace and hot tub */}
       <path d="M155 550L112 575V633L155 658" stroke={WALL} strokeWidth={5} />
       <rect x={1310} y={370} width={142} height={142} rx={18} />
