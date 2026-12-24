@@ -44,13 +44,10 @@ body:has(.hl) .nav-inquire:hover { background: var(--charcoal); color: #fff; }
 
 .hl section.hl-about { padding-top: 0; }
 
-/* The home's own finishes, on the same Alabaster as its walls */
-.hl section.hl-finishes { background: var(--alabaster); }
-.hl-finishes-inner { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 6vw; align-items: center; }
-.hl-finishes img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: center 80%; }
-.hl-finishes ul { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 28px; margin-top: 40px; }
-.hl-finishes li { padding-top: 16px; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.5; color: #434b47; }
-.hl-finishes li b { display: block; font-size: 16px; font-weight: 600; color: var(--charcoal); }
+/* Inside the home, on the same Alabaster as its walls */
+.hl section.hl-inside { background: var(--alabaster); }
+.hl-inside-inner { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 6vw; align-items: center; }
+.hl-inside img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: center 80%; }
 
 .hl .home-about-copy { margin-top: 24px; }
 .hl .home-about-copy p { color: #434b47; margin-bottom: 20px; }
@@ -81,7 +78,7 @@ body:has(.hl) .nav-inquire:hover { background: var(--charcoal); color: #fff; }
   .hl-specs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 900px) {
-  .hl-open-top, .hl-faq, .hl-ask, .hl-finishes-inner { grid-template-columns: minmax(0, 1fr); }
+  .hl-open-top, .hl-faq, .hl-ask, .hl-inside-inner { grid-template-columns: minmax(0, 1fr); }
   .hl-figures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hl-why { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 32px; }
 }
@@ -95,6 +92,5 @@ body:has(.hl) .nav-inquire:hover { background: var(--charcoal); color: #fff; }
   .hl-specs, .hl-gallery, .hl-why { grid-template-columns: minmax(0, 1fr); }
   .hl-gallery { gap: 28px; }
   .hl-features { columns: auto; }
-  .hl-finishes ul { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .hl-actions .hl-btn { flex: 1 1 100%; }
 }

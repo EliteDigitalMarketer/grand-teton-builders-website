@@ -122,16 +122,6 @@ const figures = [
   { label: 'Expected finish', value: 'Spring 2027' },
 ]
 
-// Names from the finishes brochure
-const finishes = [
-  { name: 'Saffron Cedar', use: 'LP SmartSide siding' },
-  { name: 'Abyss Black', use: 'Board and batten' },
-  { name: 'Flint Hills Lueders', use: 'Stone veneer' },
-  { name: 'Alabaster', use: 'Walls and ceilings' },
-  { name: 'Caramel', use: 'Lower cabinets and island' },
-  { name: 'Champagne bronze', use: 'Kitchen faucet and hardware' },
-]
-
 const specs = [
   { label: 'Home Name', value: 'The Powder Chalet' },
   { label: 'Address', value: '1230 Wind River Trail' },
@@ -376,9 +366,9 @@ export default function DriggsHomePage() {
           </div>
         </section>
 
-        {/* COLORS AND FINISHES */}
-        <section className="hl-finishes" aria-labelledby="finishes-heading">
-          <div className="hl-finishes-inner">
+        {/* INSIDE */}
+        <section className="hl-inside" aria-labelledby="inside-heading">
+          <div className="hl-inside-inner">
             <Image
               src="/powder-chalet/kitchen.jpg"
               alt="Rendering of the kitchen with Douglas fir beams, a wood range hood, black pendants and champagne bronze faucet"
@@ -388,19 +378,15 @@ export default function DriggsHomePage() {
               loading="lazy"
             />
             <div>
-              <h2 id="finishes-heading">Cedar, Stone and Champagne Bronze</h2>
+              <h2 id="inside-heading">Warm Inside, Mountain Outside</h2>
               <p className="hl-lead">
-                A warm, organic palette runs from the siding to the kitchen, with matte black
-                and champagne bronze details throughout.
+                Douglas fir beams run across the vaulted ceiling, and an 8.5 ft island gives
+                everyone a place to gather. A three-sided fireplace with a timber mantel warms
+                the great room.
               </p>
-              <ul>
-                {finishes.map(({ name, use }) => (
-                  <li key={name}>
-                    <b>{name}</b>
-                    {use}
-                  </li>
-                ))}
-              </ul>
+              <div className="hl-actions">
+                <a href="#inquiry" className="hl-btn">Get the Info Packet</a>
+              </div>
             </div>
           </div>
         </section>
