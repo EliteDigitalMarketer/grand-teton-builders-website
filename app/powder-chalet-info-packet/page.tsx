@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description:
     'Price, floor plan, renderings and finishes for The Powder Chalet, a new 4-bedroom mountain-modern home in Driggs, Idaho.',
   alternates: { canonical: '/powder-chalet-info-packet' },
-  // Remove once the form is connected to NurturePro/GHL, then add the page to sitemap.ts
+  // Remove once a test sign-up has gone through, then add the page to sitemap.ts
   robots: { index: false, follow: false },
 }
 
