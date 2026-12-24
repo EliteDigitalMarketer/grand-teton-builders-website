@@ -436,20 +436,22 @@ section { padding: 96px 5vw; }
   filter: sepia(6%) contrast(1.04);
 }
 
-/* About section on the Powder Chalet listing page. The text is much taller than the
+/* About section on the home listing pages. The text is much taller than the
    photo until about 1500px, so below that the photo sits on top, full width. */
 .home-about { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
 .home-about-img img { display: block; width: 100%; height: auto; }
+.home-about-img-tall { position: relative; aspect-ratio: 4 / 5; }
 @media (max-width: 1500px) {
   .home-about { grid-template-columns: minmax(0, 1fr); gap: 48px; }
   .home-about-img { order: -1; }
+  .home-about-img-tall { aspect-ratio: 21 / 9; }
   .home-about-img img { aspect-ratio: 21 / 9; object-fit: cover; object-position: center 48%; }
   .home-about-copy { columns: 2; column-gap: 64px; }
   .home-about-copy p { break-inside: avoid; }
 }
 @media (max-width: 900px) {
   .home-about { gap: 32px; }
-  .home-about-img img { aspect-ratio: 4 / 3; }
+  .home-about-img-tall, .home-about-img img { aspect-ratio: 4 / 3; }
   .home-about-copy { columns: auto; }
 }
 

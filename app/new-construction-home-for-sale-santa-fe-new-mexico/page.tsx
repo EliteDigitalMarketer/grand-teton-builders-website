@@ -587,12 +587,13 @@ export default function SantaFeHomePage() {
           style={{ background: 'var(--snowfield)', padding: '96px 5vw' }}
           aria-labelledby="description-heading"
         >
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 64, alignItems: 'start' }}>
+          <div className="home-about">
             <div>
               <p className="section-eyebrow">About 6 High Desert Vista</p>
               <h2 className="section-title" id="description-heading">
                 A New Contemporary Pueblo Home Built for the High Desert
               </h2>
+              <div className="home-about-copy">
               <p className="section-sub" style={{ maxWidth: '100%', marginBottom: 24 }}>
                 6 High Desert Vista is a thoughtfully designed Contemporary
                 Pueblo home, developed by Grand Teton Builders in partnership
@@ -655,20 +656,14 @@ export default function SantaFeHomePage() {
                 complete a home designed for comfort, durability, and
                 indoor-outdoor living in a beautiful high desert setting.
               </p>
+              </div>
             </div>
-            <div
-              style={{
-                width: '100%',
-                aspectRatio: '4 / 5',
-                position: 'relative',
-                overflow: 'hidden',
-              }}
-            >
+            <div className="home-about-img home-about-img-tall">
               <Image
                 src={SIDEBAR_IMAGE}
                 alt="6 High Desert Vista — elevated aerial view of the completed Contemporary Pueblo home nestled in the high desert landscape"
                 fill
-                sizes="(max-width: 768px) 100vw, 50vw"
+                sizes="(max-width: 1500px) 100vw, 50vw"
                 style={{ objectFit: 'cover' }}
               />
             </div>
