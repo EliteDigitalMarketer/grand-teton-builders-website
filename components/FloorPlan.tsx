@@ -155,12 +155,12 @@ function Details() {
           <ellipse cx={0} cy={40} rx={17} ry={23} />
         </g>
       ))}
-      {/* Primary tub, shower with its drain, then the bath tub */}
+      {/* Primary tub and shower, then the guest bath walk-in shower */}
       <rect x={1290} y={1397} width={140} height={54} rx={24} />
       <path d="M1274 1477L1451 1575M1451 1477L1274 1575" strokeWidth={2} />
       <circle cx={1362} cy={1526} r={8} fill="#FFFDF8" />
-      <rect x={104} y={1351} width={117} height={55} rx={22} />
-      <circle cx={120} cy={1378} r={4} />
+      <path d="M95 1342L230 1415M230 1342L95 1415" strokeWidth={2} />
+      <circle cx={162} cy={1378} r={8} fill="#FFFDF8" />
       {/* Kitchen sink, cooktop and refrigerator */}
       <rect x={895} y={378} width={36} height={34} rx={6} />
       <rect x={935} y={378} width={36} height={34} rx={6} />
