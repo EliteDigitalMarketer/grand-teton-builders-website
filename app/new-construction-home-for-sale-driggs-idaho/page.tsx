@@ -7,6 +7,7 @@ import SchemaOrg from '@/components/SchemaOrg'
 import FloorPlan from '@/components/FloorPlan'
 import InfoPacketForm from '@/components/InfoPacketForm'
 import '../powder-chalet-info-packet/funnel.css'
+import './listing.css'
 
 export const metadata: Metadata = {
   title: 'The Powder Chalet | New 4-Bedroom Mountain Modern Home for Sale in Driggs, Idaho',
@@ -112,6 +113,14 @@ const breadcrumbSchema = {
     },
   ],
 }
+
+const figures = [
+  { label: 'Bedrooms', value: '4' },
+  { label: 'Bathrooms', value: '2.5' },
+  { label: 'Square feet', value: '2,270' },
+  { label: 'Acre corner lot', value: '0.33' },
+  { label: 'Expected finish', value: 'Spring 2027' },
+]
 
 const specs = [
   { label: 'Home Name', value: 'The Powder Chalet' },
@@ -265,110 +274,52 @@ export default function DriggsHomePage() {
 
       <Nav />
 
-      <main>
+      <main className="hl">
         {/* HERO */}
-        <section
-          className="hero hero-chalet"
-          style={{ paddingTop: 116 }}
-          aria-label="The Powder Chalet hero"
-        >
-          <div className="hero-content">
-            <p className="hero-eyebrow">Under Construction &mdash; 1230 Wind River Trail</p>
+        <div className="hl-photo">
+          <Image
+            src="/powder-chalet-driggs-idaho-front-elevation-teton-backdrop-16-9.png"
+            alt="Rendering of The Powder Chalet at sunset with the Tetons behind it"
+            fill
+            sizes="100vw"
+            priority
+          />
+        </div>
+        <section className="hl-open" aria-label="The Powder Chalet">
+          <div className="hl-open-top">
             <h1>
-              The Powder Chalet<br />
-              in <em>Driggs, Idaho</em>
+              The Powder Chalet <span>in Driggs, Idaho</span>
             </h1>
-            <p>
-              A new 4-bedroom mountain modern home with 2,270 sq ft of single-level
-              living, 2.5 baths, oversized 2-car garage, and hot tub included &mdash;
-              designed for refined Teton Valley living.
-            </p>
-            <div className="hero-actions">
-              <a href="#inquiry" className="btn-primary">
-                Get the Info Packet
-              </a>
-              <a href="#details" className="btn-outline">
-                View Property Details
-              </a>
+            <div>
+              <p className="hl-lead">
+                A new mountain modern home at 1230 Wind River Trail, all on one level, with an
+                oversized two-car garage and the hot tub included. Now under construction.
+              </p>
+              <div className="hl-actions">
+                <a href="#inquiry" className="hl-btn">Get the Info Packet</a>
+                <a href="#floor-plan" className="hl-btn hl-btn-line">See the Floor Plan</a>
+              </div>
             </div>
           </div>
-          <div className="hero-scroll" aria-hidden="true">Scroll</div>
-        </section>
-
-        {/* PROPERTY OVERVIEW */}
-        <section
-          id="details"
-          style={{ background: 'var(--charcoal)', padding: '80px 5vw' }}
-          aria-labelledby="property-overview-heading"
-        >
-          <p className="section-eyebrow" style={{ color: 'var(--brass)' }}>Property Snapshot</p>
-          <h2
-            className="section-title"
-            id="property-overview-heading"
-            style={{ color: 'var(--limestone)' }}
-          >
-            The Powder Chalet &mdash; 1230 Wind River Trail
-          </h2>
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
-              gap: '2px',
-              marginTop: 48,
-              border: '1px solid rgba(176,138,74,0.2)',
-            }}
-            role="list"
-            aria-label="Property specifications"
-          >
-            {specs.map(({ label, value }) => (
-              <div
-                key={label}
-                role="listitem"
-                style={{
-                  background: 'rgba(255,255,255,0.03)',
-                  padding: '28px 24px',
-                  borderBottom: '1px solid rgba(176,138,74,0.1)',
-                }}
-              >
-                <div
-                  style={{
-                    fontSize: 10,
-                    letterSpacing: '0.15em',
-                    textTransform: 'uppercase',
-                    color: 'rgba(231,224,210,0.4)',
-                    marginBottom: 8,
-                  }}
-                >
-                  {label}
-                </div>
-                <div
-                  style={{
-                    fontFamily: 'var(--font-gfs-didot)',
-                    fontSize: 18,
-                    color: 'var(--limestone)',
-                    letterSpacing: '0.02em',
-                  }}
-                >
-                  {value}
-                </div>
+          <dl className="hl-figures">
+            {figures.map(({ label, value }) => (
+              <div key={label}>
+                <dt>{label}</dt>
+                <dd>{value}</dd>
               </div>
             ))}
-          </div>
+          </dl>
         </section>
 
         {/* DESCRIPTION */}
-        <section
-          style={{ background: 'var(--snowfield)', padding: '96px 5vw' }}
-          aria-labelledby="description-heading"
-        >
+        <section className="hl-soft" aria-labelledby="description-heading">
           <div className="home-about">
             <div>
-              <p className="section-eyebrow">About The Powder Chalet</p>
-              <h2 className="section-title" id="description-heading">
+              <h2 id="description-heading">
                 A New 4-Bedroom Mountain Modern Home Built for Teton Valley Living
               </h2>
               <div className="home-about-copy">
-              <p className="section-sub" style={{ maxWidth: '100%', marginBottom: 24 }}>
+              <p>
                 Welcome to The Powder Chalet at 1230 Wind River Trail &mdash; a new
                 4-bedroom mountain modern home designed for comfortable year-round
                 living in Driggs, Idaho. Sited on a 0.33-acre corner lot with Teton
@@ -378,32 +329,14 @@ export default function DriggsHomePage() {
                 refined Teton Valley look &mdash; both contemporary and rooted in
                 its mountain setting.
               </p>
-              <p
-                style={{
-                  fontSize: 14,
-                  fontWeight: 300,
-                  letterSpacing: '0.03em',
-                  color: 'var(--text-mid)',
-                  lineHeight: 1.85,
-                  marginBottom: 20,
-                }}
-              >
+              <p>
                 Inside, the floor plan centers around a vaulted great room with exposed Douglas
                 fir beams and a three-sided electric fireplace, open to the dining area and
                 kitchen. The kitchen includes an 8.5 ft island, two-tone slim Shaker cabinetry,
                 quartz countertops, and a walk-in pantry, and a three-panel glass slider
                 connects the living space to the rear patio.
               </p>
-              <p
-                style={{
-                  fontSize: 14,
-                  fontWeight: 300,
-                  letterSpacing: '0.03em',
-                  color: 'var(--text-mid)',
-                  lineHeight: 1.85,
-                  marginBottom: 20,
-                }}
-              >
+              <p>
                 The private primary suite includes a walk-in closet and a spa-style bath with a
                 freestanding soaking tub, rain shower, and dual vanity. Two additional bedrooms sit in a separate wing of
                 the home, creating practical separation for family or guests. The fourth
@@ -411,15 +344,7 @@ export default function DriggsHomePage() {
                 space, making it ideal for remote work, guest use, a bunk room, hobby room,
                 or additional sleeping space.
               </p>
-              <p
-                style={{
-                  fontSize: 14,
-                  fontWeight: 300,
-                  letterSpacing: '0.03em',
-                  color: 'var(--text-mid)',
-                  lineHeight: 1.85,
-                }}
-              >
+              <p>
                 Built with mountain living in mind, The Powder Chalet also includes a
                 dedicated laundry/mudroom, an owner&rsquo;s lock-off closet, and an oversized
                 680 sq ft two-car garage with a 9 ft tall door for lifted trucks, vans, and
@@ -442,334 +367,110 @@ export default function DriggsHomePage() {
         </section>
 
         {/* FLOOR PLAN */}
-        <section
-          id="floor-plan"
-          style={{ background: '#fffdf8', padding: '96px 5vw' }}
-          aria-labelledby="floor-plan-heading"
-        >
-          <p className="section-eyebrow">Floor Plan</p>
-          <h2 className="section-title" id="floor-plan-heading">
-            Single-Level Living, Room by Room
-          </h2>
-          <p className="section-sub">
+        <section id="floor-plan" aria-labelledby="floor-plan-heading">
+          <h2 id="floor-plan-heading">Single-Level Living, Room by Room</h2>
+          <p className="hl-lead">
             Everything is on one level, with the primary suite set apart from the two
             guest bedrooms.
           </p>
           <FloorPlan />
-          <p style={{ fontSize: 13, color: 'var(--text-mid)' }}>
+          <p style={{ fontSize: 14, color: 'var(--slate)' }}>
             Simplified for illustration. Room sizes are approximate and may change.
           </p>
         </section>
 
         {/* RENDERINGS GALLERY */}
-        <section
-          style={{ background: 'var(--charcoal)', padding: '96px 5vw' }}
-          aria-labelledby="renderings-heading"
-        >
-          <p className="section-eyebrow" style={{ color: 'var(--brass)' }}>Renderings</p>
-          <h2
-            className="section-title"
-            id="renderings-heading"
-            style={{ color: 'var(--limestone)' }}
-          >
-            The Powder Chalet in Detail
-          </h2>
-          <p className="section-sub" style={{ color: 'rgba(231,224,210,0.6)' }}>
-            Architectural renderings of the new 4-bedroom mountain modern home at
-            1230 Wind River Trail, Driggs, Idaho. Furniture, decor and landscaping
-            shown are illustrative and not included.
+        <section className="hl-soft" aria-labelledby="renderings-heading">
+          <h2 id="renderings-heading">The Powder Chalet in Detail</h2>
+          <p className="hl-lead">
+            Architectural renderings. Furniture, decor and landscaping shown are illustrative
+            and not included.
           </p>
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-              gap: 24,
-              marginTop: 48,
-            }}
-            role="list"
-            aria-label="The Powder Chalet renderings"
-          >
+          <div className="hl-gallery">
             {renderings.map(({ src, alt, caption }) => (
-              <figure
-                key={src}
-                role="listitem"
-                style={{
-                  margin: 0,
-                  background: 'rgba(255,255,255,0.04)',
-                  borderTop: '2px solid rgba(176,138,74,0.3)',
-                }}
-              >
+              <figure key={src}>
                 <Image
                   src={src}
                   alt={alt}
                   width={1448}
                   height={1086}
-                  style={{ width: '100%', height: 'auto', display: 'block' }}
+                  sizes="(max-width: 640px) 100vw, 50vw"
                   loading="lazy"
                 />
-                <figcaption
-                  style={{
-                    padding: '18px 22px',
-                    fontSize: 11,
-                    letterSpacing: '0.15em',
-                    textTransform: 'uppercase',
-                    color: 'rgba(231,224,210,0.6)',
-                  }}
-                >
-                  {caption}
-                </figcaption>
+                <figcaption>{caption}</figcaption>
               </figure>
             ))}
           </div>
         </section>
 
-        {/* FEATURES */}
-        <section
-          style={{ background: 'var(--limestone)', padding: '96px 5vw' }}
-          aria-labelledby="features-heading"
-        >
-          <p className="section-eyebrow">Home Features</p>
-          <h2 className="section-title" id="features-heading">
-            What&rsquo;s Included at The Powder Chalet
-          </h2>
-          <ul
-            style={{
-              listStyle: 'none',
-              marginTop: 40,
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-              gap: '14px 32px',
-              maxWidth: 1100,
-            }}
-            aria-label="Home features list"
-          >
-            {features.map((feat) => (
-              <li
-                key={feat}
-                style={{
-                  display: 'flex',
-                  alignItems: 'flex-start',
-                  gap: 12,
-                  fontSize: 14,
-                  fontWeight: 400,
-                  letterSpacing: '0.02em',
-                  color: 'var(--charcoal)',
-                  lineHeight: 1.6,
-                }}
-              >
-                <span
-                  aria-hidden="true"
-                  style={{
-                    display: 'block',
-                    width: 6,
-                    height: 6,
-                    background: 'var(--brass)',
-                    marginTop: 8,
-                    flexShrink: 0,
-                  }}
-                />
-                {feat}
-              </li>
+        {/* PROPERTY DETAILS */}
+        <section id="details" aria-labelledby="property-overview-heading">
+          <h2 id="property-overview-heading">Property Details</h2>
+          <dl className="hl-specs">
+            {specs.map(({ label, value }) => (
+              <div key={label}>
+                <dt>{label}</dt>
+                <dd>{value}</dd>
+              </div>
             ))}
+          </dl>
+        </section>
+
+        {/* FEATURES */}
+        <section className="hl-soft" aria-labelledby="features-heading">
+          <h2 id="features-heading">What&rsquo;s Included at The Powder Chalet</h2>
+          <ul className="hl-features">
+            {features.map((feat) => <li key={feat}>{feat}</li>)}
           </ul>
         </section>
 
         {/* WHY DRIGGS */}
-        <section
-          style={{ background: 'var(--charcoal)', padding: '96px 5vw' }}
-          aria-labelledby="driggs-heading"
-        >
-          <p className="section-eyebrow" style={{ color: 'var(--brass)' }}>Location</p>
-          <h2
-            className="section-title"
-            id="driggs-heading"
-            style={{ color: 'var(--limestone)' }}
-          >
-            Why Buyers Choose Driggs, Idaho
-          </h2>
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
-              gap: 32,
-              marginTop: 48,
-            }}
-          >
+        <section aria-labelledby="driggs-heading">
+          <h2 id="driggs-heading">Why Buyers Choose Driggs, Idaho</h2>
+          <div className="hl-why">
             {whyDriggs.map(({ title, desc }) => (
-              <div
-                key={title}
-                style={{
-                  padding: '32px 28px',
-                  background: 'rgba(255,255,255,0.04)',
-                  borderTop: '2px solid rgba(176,138,74,0.3)',
-                }}
-              >
-                <h3
-                  style={{
-                    fontFamily: 'var(--font-gfs-didot)',
-                    fontSize: 18,
-                    color: 'var(--limestone)',
-                    marginBottom: 12,
-                    letterSpacing: '0.02em',
-                    fontWeight: 400,
-                  }}
-                >
-                  {title}
-                </h3>
-                <p
-                  style={{
-                    fontSize: 13,
-                    fontWeight: 300,
-                    color: 'rgba(231,224,210,0.55)',
-                    lineHeight: 1.8,
-                    letterSpacing: '0.03em',
-                  }}
-                >
-                  {desc}
-                </p>
+              <div key={title}>
+                <h3>{title}</h3>
+                <p>{desc}</p>
               </div>
             ))}
           </div>
         </section>
 
         {/* FAQ */}
-        <section
-          style={{ background: 'var(--snowfield)', padding: '96px 5vw' }}
-          aria-labelledby="faq-heading"
-        >
-          <p className="section-eyebrow">Common Questions</p>
-          <h2 className="section-title" id="faq-heading">
-            Frequently Asked Questions
-          </h2>
-          <div style={{ marginTop: 48, maxWidth: 820 }}>
-            {faqs.map(({ q, a }, i) => (
-              <div
-                key={i}
-                style={{
-                  borderBottom: '1px solid rgba(31,36,33,0.12)',
-                  padding: '28px 0',
-                }}
-              >
-                <h3
-                  style={{
-                    fontFamily: 'var(--font-gfs-didot)',
-                    fontSize: 18,
-                    fontWeight: 400,
-                    color: 'var(--charcoal)',
-                    marginBottom: 12,
-                    letterSpacing: '0.02em',
-                  }}
-                >
-                  {q}
-                </h3>
-                <p
-                  style={{
-                    fontSize: 14,
-                    fontWeight: 300,
-                    color: 'var(--slate)',
-                    lineHeight: 1.8,
-                    letterSpacing: '0.03em',
-                  }}
-                >
-                  {a}
-                </p>
-              </div>
-            ))}
+        <section className="hl-soft" aria-labelledby="faq-heading">
+          <div className="hl-faq">
+            <h2 id="faq-heading">Frequently Asked Questions</h2>
+            <div>
+              {faqs.map(({ q, a }) => (
+                <div key={q}>
+                  <h3>{q}</h3>
+                  <p>{a}</p>
+                </div>
+              ))}
+            </div>
           </div>
         </section>
 
         {/* INQUIRY */}
-        <section
-          id="inquiry"
-          className="contact"
-          style={{ padding: '96px 5vw' }}
-          aria-labelledby="inquiry-heading"
-        >
-          <p className="section-eyebrow">Get in Touch</p>
-          <h2 className="section-title" id="inquiry-heading">
-            Get the Powder Chalet Info Packet
-          </h2>
-          <p className="section-sub">
-            Price, floor plan, renderings and finishes, all in one place. Tell us
-            where to send it, or call to talk with the builder.
-          </p>
-          <div className="contact-inner" style={{ marginTop: 56 }}>
-            <div className="contact-info">
-              <div className="contact-item">
-                <div className="contact-item-icon" aria-hidden="true">&#x1F4CD;</div>
-                <div>
-                  <div className="contact-item-label">Property Address</div>
-                  <div className="contact-item-val">1230 Wind River Trail, Driggs, ID</div>
-                </div>
-              </div>
-              <div className="contact-item">
-                <div className="contact-item-icon" aria-hidden="true">&#x1F4DE;</div>
-                <div>
-                  <div className="contact-item-label">Phone</div>
-                  <div className="contact-item-val">
-                    <a href="tel:+12082623669" style={{ color: '#fff', textDecoration: 'none' }}>
-                      (208) 262-3669
-                    </a>
-                  </div>
-                </div>
-              </div>
-              <div className="contact-item">
-                <div className="contact-item-icon" aria-hidden="true">&#x2709;</div>
-                <div>
-                  <div className="contact-item-label">Email</div>
-                  <div className="contact-item-val">
-                    <a href="mailto:Hello@grandtetonbuilders.com" style={{ color: '#fff', textDecoration: 'none' }}>
-                      Hello@grandtetonbuilders.com
-                    </a>
-                  </div>
-                </div>
-              </div>
-              <div className="contact-highlight">
-                <p className="contact-highlight-title">Under Construction</p>
-                <p className="contact-highlight-body">
-                  The Powder Chalet is under construction, with completion
-                  anticipated in spring 2027.
-                </p>
-              </div>
-              <div style={{ marginTop: 24 }}>
-                <p
-                  style={{
-                    fontSize: 12,
-                    letterSpacing: '0.1em',
-                    textTransform: 'uppercase',
-                    color: 'var(--brass)',
-                    marginBottom: 12,
-                  }}
-                >
-                  Also Explore
-                </p>
-                <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 10 }}>
-                  <li>
-                    <Link
-                      href="/projects"
-                      style={{ fontSize: 13, color: 'rgba(255,255,255,0.55)', textDecoration: 'none', letterSpacing: '0.03em' }}
-                    >
-                      View All Projects
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="/custom-home-builders-driggs-idaho"
-                      style={{ fontSize: 13, color: 'rgba(255,255,255,0.55)', textDecoration: 'none', letterSpacing: '0.03em' }}
-                    >
-                      Build a Custom Home in Driggs, Idaho
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="/spec-homes-driggs-idaho"
-                      style={{ fontSize: 13, color: 'rgba(255,255,255,0.55)', textDecoration: 'none', letterSpacing: '0.03em' }}
-                    >
-                      Future Spec Homes in Driggs, Idaho
-                    </Link>
-                  </li>
-                </ul>
-              </div>
+        <section id="inquiry" aria-labelledby="inquiry-heading">
+          <div className="hl-ask">
+            <div>
+              <h2 id="inquiry-heading">Get the Powder Chalet Info Packet</h2>
+              <p className="hl-lead">
+                Price, floor plan, renderings and finishes, all in one place. Tell us
+                where to send it, or call to talk with the builder.
+              </p>
+              <address>
+                <a href="tel:+12082623669">(208) 262-3669</a>
+                <a href="mailto:Hello@grandtetonbuilders.com">Hello@grandtetonbuilders.com</a>
+                <span>1230 Wind River Trail, Driggs, Idaho</span>
+              </address>
+              <ul>
+                <li><Link href="/projects">View All Projects</Link></li>
+                <li><Link href="/custom-home-builders-driggs-idaho">Build a Custom Home in Driggs, Idaho</Link></li>
+                <li><Link href="/spec-homes-driggs-idaho">Future Spec Homes in Driggs, Idaho</Link></li>
+              </ul>
             </div>
             <div className="pc pc-form-panel">
               <InfoPacketForm />

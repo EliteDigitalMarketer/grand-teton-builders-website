@@ -1,0 +1,88 @@
+/* Light listing page for The Powder Chalet. Scoped to .hl so other pages keep their look. */
+.hl { --brass-ink: #7d5d26; --line: rgba(31, 36, 33, 0.16); background: #fff; color: var(--charcoal); font-size: 16px; line-height: 1.7; padding-top: 112px; }
+.hl section { padding: clamp(64px, 8.5vw, 136px) 5vw; background: #fff; scroll-margin-top: 0; }
+.hl section.hl-soft { background: var(--snowfield); }
+.hl section > * { max-width: 1320px; margin-left: auto; margin-right: auto; }
+.hl h1, .hl h2, .hl h3 { font-family: var(--font-gfs-didot); font-weight: 400; line-height: 1.12; text-wrap: balance; letter-spacing: 0; }
+.hl h2 { font-size: clamp(32px, 3.9vw, 54px); }
+.hl h3 { font-size: 23px; line-height: 1.25; }
+.hl-lead { color: var(--slate); max-width: 38em; }
+.hl h2 + .hl-lead { margin-top: 18px; }
+.hl a:focus-visible, .hl button:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; }
+
+.hl-btn { display: inline-block; padding: 16px 30px; border: 1px solid var(--charcoal); background: var(--charcoal); color: #fff; font-size: 15px; font-weight: 500; line-height: 1.3; text-align: center; text-decoration: none; transition: background 0.2s, color 0.2s; }
+.hl-btn:hover { background: #fff; color: var(--charcoal); }
+.hl-btn-line { background: transparent; color: var(--charcoal); }
+.hl-btn-line:hover { background: var(--charcoal); color: #fff; }
+
+/* White header with the dark logo on this page only */
+body:has(.hl) nav { background: #fff; backdrop-filter: none; -webkit-backdrop-filter: none; height: 112px; border-bottom-color: rgba(31, 36, 33, 0.1); }
+body:has(.hl) .nav-logo-img { height: 104px; filter: brightness(0) opacity(0.86); }
+body:has(.hl) .nav-menu-btn { color: var(--charcoal); text-shadow: none; }
+body:has(.hl) .nav-menu-icon, body:has(.hl) .nav-menu-icon::before, body:has(.hl) .nav-menu-icon::after { box-shadow: none; }
+body:has(.hl) .nav-inquire { background: transparent; color: var(--charcoal); border: 1px solid var(--charcoal); box-shadow: none; }
+body:has(.hl) .nav-inquire:hover { background: var(--charcoal); color: #fff; }
+
+/* Opening: the whole photo, untinted, then the name on white */
+.hl-photo { position: relative; height: min(66vh, 52vw); min-height: 340px; }
+.hl-photo img { object-fit: cover; object-position: center 62%; }
+.hl section.hl-open { padding-top: clamp(36px, 4.6vw, 72px); padding-bottom: clamp(56px, 6vw, 96px); }
+.hl-open-top { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 32px 6vw; align-items: end; }
+.hl-open h1 { font-size: clamp(42px, 6.2vw, 92px); line-height: 1.02; }
+.hl-open h1 span { display: block; font-size: 0.42em; line-height: 1.3; margin-top: 0.35em; color: var(--brass-ink); }
+.hl-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.hl-figures { display: grid; grid-template-columns: repeat(5, auto); justify-content: space-between; gap: 28px 32px; margin-top: clamp(40px, 5vw, 76px); padding-top: 32px; border-top: 1px solid var(--line); }
+.hl-figures dd { font-family: var(--font-gfs-didot); font-size: clamp(28px, 3vw, 42px); line-height: 1.1; }
+.hl-figures div { display: flex; flex-direction: column-reverse; gap: 6px; }
+.hl-figures dt { font-size: 14px; color: var(--slate); }
+
+.hl-specs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 5vw; margin-top: 44px; }
+.hl-specs div { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 16px; padding: 16px 0; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.5; }
+.hl-specs dt { color: var(--slate); }
+.hl-specs dd { font-weight: 500; }
+
+.hl .home-about-copy { margin-top: 24px; }
+.hl .home-about-copy p { color: #434b47; margin-bottom: 20px; }
+
+.hl-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 28px; margin-top: 52px; }
+.hl-gallery figure { margin: 0; }
+.hl-gallery img { display: block; width: 100%; height: auto; }
+.hl-gallery figcaption { margin-top: 12px; font-size: 15px; color: var(--slate); }
+
+.hl-features { list-style: none; columns: 2; column-gap: 6vw; margin-top: 44px; }
+.hl-features li { break-inside: avoid; padding: 15px 0; border-top: 1px solid var(--line); line-height: 1.5; }
+
+.hl-why { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px 5vw; margin-top: 52px; }
+.hl-why p { margin-top: 10px; color: var(--slate); }
+
+.hl-faq { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: 32px 6vw; align-items: start; }
+.hl-faq > div > div { padding: 26px 0; border-top: 1px solid var(--line); }
+.hl-faq > div > div:first-child { border-top: 0; padding-top: 4px; }
+.hl-faq > div p { margin-top: 10px; color: var(--slate); }
+
+.hl-ask { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 48px 7vw; align-items: start; }
+.hl-ask address { font-style: normal; margin-top: 32px; display: grid; gap: 4px; font-size: 17px; }
+.hl-ask address a { color: inherit; text-decoration-color: var(--brass); text-underline-offset: 4px; width: fit-content; padding: 4px 0; }
+.hl-ask ul { list-style: none; margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); }
+.hl-ask li a { display: inline-block; padding: 6px 0; font-size: 15px; color: var(--slate); }
+
+@media (max-width: 1100px) {
+  .hl-specs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 900px) {
+  .hl-open-top, .hl-faq, .hl-ask { grid-template-columns: minmax(0, 1fr); }
+  .hl-figures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hl-why { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 32px; }
+}
+@media (max-width: 768px) {
+  .hl { padding-top: 88px; }
+  body:has(.hl) nav { height: 88px; }
+  body:has(.hl) .nav-logo-img { height: 80px; }
+  .hl-photo { height: 74vw; min-height: 0; }
+}
+@media (max-width: 640px) {
+  .hl-specs, .hl-gallery, .hl-why { grid-template-columns: minmax(0, 1fr); }
+  .hl-gallery { gap: 28px; }
+  .hl-features { columns: auto; }
+  .hl-actions .hl-btn { flex: 1 1 100%; }
+}
