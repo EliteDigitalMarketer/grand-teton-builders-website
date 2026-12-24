@@ -127,8 +127,8 @@ const labels: Label[] = [
   { at: [1005, 1405], lines: ['Walk-in', 'closet'], small: true },
   { at: [969, 1528], lines: ['Mech.'], small: true },
   { at: [862, 1900], lines: ['Two-car garage'], size: '25′0″ × 24′6″' },
-  { at: [760, 246], lines: ['Covered', 'patio'], size: '24′6″ × 8′0″' },
-  { at: [1279, 560], lines: ['Open patio'], size: '13′6″ × 25′6″' },
+  { at: [760, 246], lines: ['Covered', 'patio'], size: '240 sq ft' },
+  { at: [1279, 560], lines: ['Open patio'], size: '360 sq ft' },
   { at: [1381, 219], lines: ['Hot', 'tub'], small: true },
   { at: [165, 929], lines: ['Front', 'porch'], small: true },
 ]

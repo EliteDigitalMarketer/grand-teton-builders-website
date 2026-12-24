@@ -41,7 +41,7 @@ const propertySchema = {
   name: 'The Powder Chalet — 1230 Wind River Trail, Driggs, Idaho',
   alternateName: 'The Powder Chalet',
   description:
-    'The Powder Chalet is a new 4-bedroom mountain modern home on a 0.33-acre corner lot in Driggs, Idaho with Teton views. Features include 2,270 sq ft of single-level living, a vaulted great room, primary suite, office/flex bedroom, 2.5 bathrooms, a 680 sq ft attached 2-car garage, a 540 sq ft rear patio, and an included hot tub. Under construction in Shoshoni Plains, Teton Valley, with completion anticipated in spring 2027.',
+    'The Powder Chalet is a new 4-bedroom mountain modern home on a 0.33-acre corner lot in Driggs, Idaho with Teton views. Features include 2,270 sq ft of single-level living, a vaulted great room, primary suite, office/flex bedroom, 2.5 bathrooms, a 680 sq ft attached 2-car garage, 240 sq ft of covered patio plus 360 sq ft uncovered, and an included hot tub. Under construction in Shoshoni Plains, Teton Valley, with completion anticipated in spring 2027.',
   image: [
     'https://grand-teton-builders.vercel.app/powder-chalet-driggs-idaho-front-elevation-teton-backdrop-16-9.png',
     'https://grand-teton-builders.vercel.app/powder-chalet-driggs-idaho-home-for-sale-front-porch-stone-accents-rendering-4-3.png',
@@ -81,7 +81,7 @@ const propertySchema = {
     { '@type': 'LocationFeatureSpecification', name: 'Office/flex bedroom with closet' },
     { '@type': 'LocationFeatureSpecification', name: 'Attached 2-car garage (680 sq ft) with 9 ft tall door' },
     { '@type': 'LocationFeatureSpecification', name: 'Single-level living' },
-    { '@type': 'LocationFeatureSpecification', name: '540 sq ft rear patio, partly covered, with hot tub included' },
+    { '@type': 'LocationFeatureSpecification', name: '240 sq ft covered patio and 360 sq ft uncovered patio, with hot tub included' },
     { '@type': 'LocationFeatureSpecification', name: 'Cedar-toned LP SmartSide siding with stone veneer accents' },
   ],
   provider: {
@@ -125,7 +125,7 @@ const specs = [
   { label: 'Bathrooms', value: '2 full, 1 half' },
   { label: 'Layout', value: 'Single-level' },
   { label: 'Garage', value: '680 sq ft, 2-car, 9 ft tall door' },
-  { label: 'Patio', value: '540 sq ft, part covered' },
+  { label: 'Patio', value: '240 sq ft covered, 360 sq ft uncovered' },
   { label: 'Hot Tub', value: 'Included' },
   { label: 'Rentals', value: 'Short-term rentals permitted' },
   { label: 'Status', value: 'Under construction' },
@@ -143,7 +143,7 @@ const features = [
   '33-inch Ruvati workstation sink and walk-in pantry',
   'Primary suite with freestanding soaking tub, rain shower, and walk-in closet',
   'Dedicated laundry/mudroom and owner’s lock-off closet',
-  '540 sq ft rear patio, part of it covered, with a three-panel glass slider',
+  '600 sq ft of patio (240 covered, 360 uncovered) with a three-panel glass slider',
   'Hot tub included',
   'Oversized 680 sq ft two-car garage with 9 ft tall door',
   'Cedar-toned LP SmartSide siding with stone veneer accents',
@@ -220,7 +220,7 @@ const faqs = [
   },
   {
     q: 'How big is The Powder Chalet and what is the floor plan?',
-    a: 'The Powder Chalet offers 2,270 sq ft of finished single-level living with 4 bedrooms and 2.5 bathrooms, including a vaulted great room, dining area, kitchen with an 8.5 ft island and walk-in pantry, a primary suite with walk-in closet, two additional bedrooms in a separate wing, and a 4th bedroom designed as a flexible office or guest room with closet. The home also includes a 680 sq ft attached 2-car garage with a 9 ft tall door and a 540 sq ft rear patio, part of it covered. It sits on a 0.33-acre corner lot with Teton views.',
+    a: 'The Powder Chalet offers 2,270 sq ft of finished single-level living with 4 bedrooms and 2.5 bathrooms, including a vaulted great room, dining area, kitchen with an 8.5 ft island and walk-in pantry, a primary suite with walk-in closet, two additional bedrooms in a separate wing, and a 4th bedroom designed as a flexible office or guest room with closet. The home also includes a 680 sq ft attached 2-car garage with a 9 ft tall door and 600 sq ft of rear patio: 240 sq ft covered and 360 sq ft uncovered. It sits on a 0.33-acre corner lot with Teton views.',
   },
   {
     q: 'Can I select finishes or make changes to the home?',
@@ -421,7 +421,7 @@ export default function DriggsHomePage() {
                 Built with mountain living in mind, The Powder Chalet also includes a
                 dedicated laundry/mudroom, an owner&rsquo;s lock-off closet, and an oversized
                 680 sq ft two-car garage with a 9 ft tall door for lifted trucks, vans, and
-                roof racks. The 540 sq ft rear patio, part of it covered, has room for outdoor
+                roof racks. The rear patio, 240 sq ft covered and 360 sq ft uncovered, has room for outdoor
                 dining and the included hot tub.
               </p>
             </div>

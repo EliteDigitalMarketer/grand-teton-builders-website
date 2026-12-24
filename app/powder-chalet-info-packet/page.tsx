@@ -31,7 +31,7 @@ const inside = [
     img: 'rear-patio',
     alt: 'Rendering of the covered rear patio and hot tub at sunset',
     title: 'What comes with the home',
-    text: 'The hot tub, the 540 sq ft patio, the oversized garage, and what is not included.',
+    text: 'The hot tub, the covered and open patios, the oversized garage, and what is not included.',
   },
   {
     img: 'garage',

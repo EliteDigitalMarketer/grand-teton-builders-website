@@ -25,7 +25,7 @@ const glance = [
   ['Bathrooms', '2 full, 1 half'],
   ['Lot', '0.33 acre corner lot'],
   ['Garage', 'Attached two-car, 680 sq ft, 9 ft tall door'],
-  ['Patio', '540 sq ft off the living space, part of it covered'],
+  ['Patio', '240 sq ft covered, plus 360 sq ft uncovered'],
   ['Rentals', 'Short-term rentals permitted'],
   ['Status', 'Under construction, anticipated completion spring 2027'],
 ]
@@ -160,8 +160,9 @@ export default function ThankYouPage() {
             <div>
               <h2>Outside and in the garage</h2>
               <p>
-                The 540 sq ft patio opens from the living space, with a covered section for bad
-                weather and room for the hot tub, which is included. The garage door is 9 ft tall, planned with lifted trucks, vans and roof racks in mind.
+                The living space opens to 240 sq ft of covered patio for bad
+                weather, plus 360 sq ft of uncovered patio with room for the hot tub, which is included.
+                The garage door is 9 ft tall, planned with lifted trucks, vans and roof racks in mind.
               </p>
             </div>
             <div>
