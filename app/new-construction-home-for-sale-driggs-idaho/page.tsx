@@ -4,6 +4,8 @@ import Link from 'next/link'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import SchemaOrg from '@/components/SchemaOrg'
+import InfoPacketForm from '@/components/InfoPacketForm'
+import '../powder-chalet-info-packet/funnel.css'
 
 export const metadata: Metadata = {
   title: 'The Powder Chalet | New 4-Bedroom Mountain Modern Home for Sale in Driggs, Idaho',
@@ -723,11 +725,11 @@ export default function DriggsHomePage() {
         >
           <p className="section-eyebrow">Get in Touch</p>
           <h2 className="section-title" id="inquiry-heading">
-            Inquire About The Powder Chalet
+            Get the Powder Chalet Info Packet
           </h2>
           <p className="section-sub">
-            Request details, ask about finish selections, or schedule a private
-            conversation about the home with Grand Teton Builders.
+            Price, floor plan, renderings and finishes, all in one place. Tell us
+            where to send it, or call to talk with the builder.
           </p>
           <div className="contact-inner" style={{ marginTop: 56 }}>
             <div className="contact-info">
@@ -761,11 +763,10 @@ export default function DriggsHomePage() {
                 </div>
               </div>
               <div className="contact-highlight">
-                <p className="contact-highlight-title">The Powder Chalet &mdash; Coming Soon</p>
+                <p className="contact-highlight-title">Under Construction</p>
                 <p className="contact-highlight-body">
-                  The Powder Chalet is currently in pre-construction. Early
-                  inquiries may have the opportunity to participate in certain
-                  finish selections.
+                  The Powder Chalet is under construction, with completion
+                  anticipated in spring 2027.
                 </p>
               </div>
               <div style={{ marginTop: 24 }}>
@@ -808,8 +809,9 @@ export default function DriggsHomePage() {
                 </ul>
               </div>
             </div>
-            {/* Inquiry form removed — placeholder reserves grid space until custom form is added */}
-            <div className="contact-form" aria-hidden="true" />
+            <div className="pc pc-form-panel">
+              <InfoPacketForm />
+            </div>
           </div>
         </section>
       </main>
