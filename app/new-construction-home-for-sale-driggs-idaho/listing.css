@@ -49,6 +49,15 @@ body:has(.hl) .nav-inquire:hover { background: var(--charcoal); color: #fff; }
 .hl-inside-inner { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 6vw; align-items: center; }
 .hl-inside img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: center 80%; }
 
+/* Beside the text on large screens, the photos fill the full height of the copy */
+.hl-about-pair { display: none; }
+@media (min-width: 1501px) {
+  .hl .home-about { align-items: stretch; }
+  .hl .home-about-img { display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: 16px; }
+  .hl .home-about-img > img { height: 0; min-height: 100%; object-fit: cover; }
+  .hl-about-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .hl-about-pair img { aspect-ratio: 4 / 3; object-fit: cover; }
+}
 .hl .home-about-copy { margin-top: 24px; }
 .hl .home-about-copy p { color: #434b47; margin-bottom: 20px; }
 

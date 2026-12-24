@@ -413,6 +413,24 @@ export default function DriggsHomePage() {
                 sizes="(max-width: 1500px) 100vw, 50vw"
                 loading="lazy"
               />
+              <div className="hl-about-pair">
+                <Image
+                  src="/powder-chalet-driggs-idaho-home-for-sale-rear-patio-hot-tub-rendering-4-3.png"
+                  alt="Rendering of the rear patio with the hot tub, outdoor dining and glass slider"
+                  width={1448}
+                  height={1086}
+                  sizes="320px"
+                  loading="lazy"
+                />
+                <Image
+                  src="/powder-chalet-driggs-idaho-home-for-sale-front-exterior-garage-rendering-4-3.png"
+                  alt="Rendering of the front of the home from the driveway and two-car garage"
+                  width={1448}
+                  height={1086}
+                  sizes="320px"
+                  loading="lazy"
+                />
+              </div>
             </div>
           </div>
         </section>
