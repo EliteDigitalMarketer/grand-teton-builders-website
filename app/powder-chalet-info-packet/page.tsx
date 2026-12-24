@@ -96,8 +96,8 @@ export default function InfoPacketPage() {
         <div className="pc-now">
           <div className="pc-now-img">
             <Image
-              src="/powder-chalet/progress-november-2026.jpg"
-              alt="Aerial photo of The Powder Chalet under construction with windows in and roofing underway"
+              src="/powder-chalet/progress-sunset-december-2026.jpg"
+              alt="The Powder Chalet under construction in the snow at sunset, seen from the garage side"
               fill
               sizes="(max-width: 960px) 100vw, 60vw"
             />
@@ -105,8 +105,8 @@ export default function InfoPacketPage() {
           <div className="pc-now-copy">
             <h2>Already taking shape</h2>
             <p>
-              This is the home on November 25, 2026, with the windows in and the roof going on.
-              We expect to finish in spring 2027.
+              This is the home at sunset on December 15, 2026, framed and wrapped, with the windows
+              in. We expect to finish in spring 2027.
             </p>
             <a href="#get-the-packet" className="pc-btn">Send Me the Property Features &amp; Finishes</a>
           </div>

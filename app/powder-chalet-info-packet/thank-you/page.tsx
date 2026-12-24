@@ -206,8 +206,8 @@ export default function ThankYouPage() {
         <div className="pc-now">
           <div className="pc-now-img">
             <Image
-              src="/powder-chalet/progress-november-2026.jpg"
-              alt="Aerial photo of The Powder Chalet under construction on November 25, 2026"
+              src="/powder-chalet/progress-sunset-december-2026.jpg"
+              alt="The Powder Chalet under construction in the snow at sunset on December 15, 2026"
               fill
               sizes="(max-width: 960px) 100vw, 60vw"
             />
@@ -215,7 +215,7 @@ export default function ThankYouPage() {
           <div className="pc-now-copy">
             <h2>Questions first?</h2>
             <p>
-              Call or email the builder about finishes, timing or anything in the packet. The photo shows progress on November 25, 2026.
+              Call or email the builder about finishes, timing or anything in the packet. The photo shows progress on December 15, 2026.
             </p>
             <a href="tel:+12082623669" className="pc-btn">Call (208) 262-3669</a>
             <p>
