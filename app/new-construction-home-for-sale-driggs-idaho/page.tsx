@@ -122,14 +122,14 @@ const figures = [
   { label: 'Expected finish', value: 'Spring 2027' },
 ]
 
-// Names from the finishes brochure; chip colors sampled from the renderings, except
+// Names from the finishes brochure; chip colors matched to the renderings, except
 // Alabaster (SW 7008) and champagne bronze (the brand brass)
 const finishes = [
   { color: '#9e5e32', name: 'Saffron Cedar', use: 'LP SmartSide siding' },
   { color: '#282728', name: 'Abyss Black', use: 'Board and batten' },
-  { color: '#ebc095', name: 'Flint Hills Lueders', use: 'Stone veneer' },
+  { color: '#CFC5B5', name: 'Flint Hills Lueders', use: 'Stone veneer' },
   { color: '#EDEAE0', name: 'Alabaster', use: 'Walls and ceilings' },
-  { color: '#dca571', name: 'Caramel', use: 'Lower cabinets and island' },
+  { color: '#C89563', name: 'Caramel', use: 'Lower cabinets and island' },
   { color: '#B08A4A', name: 'Champagne bronze', use: 'Kitchen faucet and hardware' },
 ]
 
