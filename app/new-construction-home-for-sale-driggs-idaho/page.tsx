@@ -122,6 +122,17 @@ const figures = [
   { label: 'Expected finish', value: 'Spring 2027' },
 ]
 
+// Names from the finishes brochure; chip colors sampled from the renderings, except
+// Alabaster (SW 7008) and champagne bronze (the brand brass)
+const finishes = [
+  { color: '#9e5e32', name: 'Saffron Cedar', use: 'LP SmartSide siding' },
+  { color: '#282728', name: 'Abyss Black', use: 'Board and batten' },
+  { color: '#ebc095', name: 'Flint Hills Lueders', use: 'Stone veneer' },
+  { color: '#EDEAE0', name: 'Alabaster', use: 'Walls and ceilings' },
+  { color: '#dca571', name: 'Caramel', use: 'Lower cabinets and island' },
+  { color: '#B08A4A', name: 'Champagne bronze', use: 'Kitchen faucet and hardware' },
+]
+
 const specs = [
   { label: 'Home Name', value: 'The Powder Chalet' },
   { label: 'Address', value: '1230 Wind River Trail' },
@@ -288,11 +299,11 @@ export default function DriggsHomePage() {
         <section className="hl-open" aria-label="The Powder Chalet">
           <div className="hl-open-top">
             <h1>
-              The Powder Chalet <span>in Driggs, Idaho</span>
+              The Powder Chalet <span>A four-season <em>mountain-modern</em> retreat in Driggs, Idaho</span>
             </h1>
             <div>
               <p className="hl-lead">
-                A new mountain modern home at 1230 Wind River Trail, all on one level, with an
+                A new home at 1230 Wind River Trail, all on one level, with an
                 oversized two-car garage and the hot tub included. Now under construction.
               </p>
               <div className="hl-actions">
@@ -312,7 +323,7 @@ export default function DriggsHomePage() {
         </section>
 
         {/* DESCRIPTION */}
-        <section className="hl-soft" aria-labelledby="description-heading">
+        <section className="hl-about" aria-labelledby="description-heading">
           <div className="home-about">
             <div>
               <h2 id="description-heading">
@@ -362,6 +373,39 @@ export default function DriggsHomePage() {
                 sizes="(max-width: 1500px) 100vw, 50vw"
                 loading="lazy"
               />
+            </div>
+          </div>
+        </section>
+
+        {/* COLORS AND FINISHES */}
+        <section className="hl-finishes" aria-labelledby="finishes-heading">
+          <div className="hl-finishes-inner">
+            <Image
+              src="/powder-chalet/kitchen.jpg"
+              alt="Rendering of the kitchen with Douglas fir beams, a wood range hood, black pendants and champagne bronze faucet"
+              width={1199}
+              height={1312}
+              sizes="(max-width: 900px) 100vw, 50vw"
+              loading="lazy"
+            />
+            <div>
+              <h2 id="finishes-heading">Cedar, Stone and Champagne Bronze</h2>
+              <p className="hl-lead">
+                A warm, organic palette runs from the siding to the kitchen, with matte black
+                and champagne bronze details throughout.
+              </p>
+              <ul>
+                {finishes.map(({ color, name, use }) => (
+                  <li key={name}>
+                    <span style={{ background: color }} aria-hidden="true" />
+                    <div>
+                      <b>{name}</b>
+                      {use}
+                    </div>
+                  </li>
+                ))}
+              </ul>
+              <p className="hl-note">Colors are approximate.</p>
             </div>
           </div>
         </section>
