@@ -566,16 +566,16 @@ export default function DriggsHomePage() {
 
         {/* FAQ */}
         <section className="hl-soft" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
           <div className="hl-faq">
-            <h2 id="faq-heading">Frequently Asked Questions</h2>
-            <div>
-              {faqs.map(({ q, a }) => (
-                <div key={q}>
+            {faqs.map(({ q, a }, i) => (
+              <details key={q} name="powder-chalet-faq" open={i === 0}>
+                <summary>
                   <h3>{q}</h3>
-                  <p>{a}</p>
-                </div>
-              ))}
-            </div>
+                </summary>
+                <p>{a}</p>
+              </details>
+            ))}
           </div>
         </section>
 
