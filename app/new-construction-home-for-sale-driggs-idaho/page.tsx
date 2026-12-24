@@ -10,7 +10,7 @@ import '../powder-chalet-info-packet/funnel.css'
 export const metadata: Metadata = {
   title: 'The Powder Chalet | New 4-Bedroom Mountain Modern Home for Sale in Driggs, Idaho',
   description:
-    'The Powder Chalet at 1230 Wind River Trail — a new 4-bedroom mountain modern home on 0.33 acres in Driggs, Idaho with Teton mountain views, 2,270 sq ft, 2.5 baths, attached 2-car garage, and large patio.',
+    'The Powder Chalet at 1230 Wind River Trail — a new 4-bedroom mountain modern home on 0.33 acres in Driggs, Idaho with Teton views, 2,270 sq ft, 2.5 baths, an oversized 2-car garage, and a hot tub included. Under construction, anticipated spring 2027.',
   alternates: {
     canonical:
       'https://grand-teton-builders.vercel.app/new-construction-home-for-sale-driggs-idaho',
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'The Powder Chalet | New 4-Bedroom Mountain Modern Home for Sale in Driggs, Idaho',
     description:
-      'The Powder Chalet at 1230 Wind River Trail — a new 4-bedroom mountain modern home on 0.33 acres in Driggs, Idaho with Teton mountain views, 2,270 sq ft, 2.5 baths, attached 2-car garage, and large patio.',
+      'The Powder Chalet at 1230 Wind River Trail — a new 4-bedroom mountain modern home on 0.33 acres in Driggs, Idaho with Teton views, 2,270 sq ft, 2.5 baths, an oversized 2-car garage, and a hot tub included. Under construction, anticipated spring 2027.',
     url: 'https://grand-teton-builders.vercel.app/new-construction-home-for-sale-driggs-idaho',
     images: [
       {
@@ -35,30 +35,13 @@ export const metadata: Metadata = {
   },
 }
 
-const propertyDetails = {
-  name: 'The Powder Chalet',
-  address: '1230 Wind River Trail',
-  subdivision: 'Shoshoni Plains',
-  status: 'Coming Soon / Pre-Construction',
-  style: 'Mountain Modern',
-  sqft: '2,270 sq ft',
-  bedrooms: '4',
-  bathrooms: '2.5',
-  garage: '692 sq ft, 2-car attached',
-  patio: '882 sq ft concrete patio/deck',
-  layout: 'Single-level living',
-  lotSize: '0.33 acres',
-  views: 'Tetons & Grand Teton',
-  price: 'Price available upon request',
-}
-
 const propertySchema = {
   '@context': 'https://schema.org',
   '@type': 'SingleFamilyResidence',
   name: 'The Powder Chalet — 1230 Wind River Trail, Driggs, Idaho',
   alternateName: 'The Powder Chalet',
   description:
-    'The Powder Chalet is a new 4-bedroom mountain modern home on a 0.33-acre lot in Driggs, Idaho with views of the Tetons and Grand Teton. Features include 2,270 sq ft of single-level living, an open-concept main living area, primary suite, office/flex bedroom, 2.5 bathrooms, attached 2-car garage, and 882 sq ft of patio space. Located in Shoshoni Plains, Teton Valley.',
+    'The Powder Chalet is a new 4-bedroom mountain modern home on a 0.33-acre corner lot in Driggs, Idaho with Teton views. Features include 2,270 sq ft of single-level living, a vaulted great room, primary suite, office/flex bedroom, 2.5 bathrooms, a 680 sq ft attached 2-car garage, a 540 sq ft rear patio, and an included hot tub. Under construction in Shoshoni Plains, Teton Valley, with completion anticipated in spring 2027.',
   image: [
     'https://grand-teton-builders.vercel.app/powder-chalet-driggs-idaho-front-elevation-teton-backdrop-16-9.png',
     'https://grand-teton-builders.vercel.app/powder-chalet-driggs-idaho-home-for-sale-front-porch-stone-accents-rendering-4-3.png',
@@ -72,6 +55,7 @@ const propertySchema = {
     streetAddress: '1230 Wind River Trail',
     addressLocality: 'Driggs',
     addressRegion: 'ID',
+    postalCode: '83422',
     addressCountry: 'US',
   },
   numberOfBedrooms: 4,
@@ -89,16 +73,16 @@ const propertySchema = {
     unitCode: 'ACR',
   },
   amenityFeature: [
-    { '@type': 'LocationFeatureSpecification', name: 'Mountain views of the Tetons and Grand Teton' },
-    { '@type': 'LocationFeatureSpecification', name: '0.33-acre lot' },
-    { '@type': 'LocationFeatureSpecification', name: 'Open-concept great room, dining, and kitchen' },
-    { '@type': 'LocationFeatureSpecification', name: 'Large kitchen island and walk-in pantry' },
+    { '@type': 'LocationFeatureSpecification', name: 'Teton views' },
+    { '@type': 'LocationFeatureSpecification', name: '0.33-acre corner lot' },
+    { '@type': 'LocationFeatureSpecification', name: 'Vaulted great room with Douglas fir beams, open to dining and kitchen' },
+    { '@type': 'LocationFeatureSpecification', name: '8.5 ft kitchen island and walk-in pantry' },
     { '@type': 'LocationFeatureSpecification', name: 'Primary suite with walk-in closet' },
     { '@type': 'LocationFeatureSpecification', name: 'Office/flex bedroom with closet' },
-    { '@type': 'LocationFeatureSpecification', name: 'Attached 2-car garage (692 sq ft)' },
+    { '@type': 'LocationFeatureSpecification', name: 'Attached 2-car garage (680 sq ft) with 9 ft tall door' },
     { '@type': 'LocationFeatureSpecification', name: 'Single-level living' },
-    { '@type': 'LocationFeatureSpecification', name: '882 sq ft concrete patio/deck' },
-    { '@type': 'LocationFeatureSpecification', name: 'Mountain modern exterior with wood siding and stone accents' },
+    { '@type': 'LocationFeatureSpecification', name: '540 sq ft rear patio, partly covered, with hot tub included' },
+    { '@type': 'LocationFeatureSpecification', name: 'Cedar-toned LP SmartSide siding with stone veneer accents' },
   ],
   provider: {
     '@type': 'LocalBusiness',
@@ -128,102 +112,45 @@ const breadcrumbSchema = {
   ],
 }
 
-const faqSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: [
-    {
-      '@type': 'Question',
-      name: 'Is The Powder Chalet available for purchase?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Yes. The Powder Chalet at 1230 Wind River Trail is a new 4-bedroom mountain modern home in Shoshoni Plains, Driggs, Idaho, currently in pre-construction. Grand Teton Builders is accepting buyer inquiries now. Contact us to learn about availability, pricing, and the build timeline.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'How big is The Powder Chalet and what is the floor plan?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'The Powder Chalet offers 2,270 sq ft of finished single-level living with 4 bedrooms and 2.5 bathrooms, including an open great room, dining area, kitchen with large island and walk-in pantry, a primary suite with walk-in closet, two additional bedrooms in a separate wing, and a 4th bedroom designed as a flexible office or guest room with closet. The home also includes a 692 sq ft attached 2-car garage and 882 sq ft of concrete patio/deck space. The home sits on a 0.33-acre lot with views of the Tetons and Grand Teton.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Can I select finishes or make changes to the home?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Because The Powder Chalet is currently in pre-construction, early buyers may have the opportunity to participate in certain finish selections and customization. Contact Grand Teton Builders to discuss what is possible based on the current build timeline.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Is The Powder Chalet a custom home or a spec home?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'The Powder Chalet is a mountain modern spec home built by Grand Teton Builders to the same quality standards as our custom homes. It is designed to reflect the mountain lifestyle of Teton Valley without requiring a buyer to manage a full custom build process from the ground up.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Where is The Powder Chalet located?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'The Powder Chalet is located at 1230 Wind River Trail in the Shoshoni Plains subdivision in Driggs, Idaho, in the heart of Teton Valley. The 0.33-acre property offers mountain views of the Tetons and Grand Teton, with easy access to Grand Targhee Resort, Jackson Hole, and four-season mountain recreation.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Can I schedule a private tour or site visit?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Yes. We welcome qualified buyers to schedule site visits and private conversations about The Powder Chalet. Call 208-262-3669 or email Hello@grandtetonbuilders.com to arrange a visit.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Is The Powder Chalet a good fit for second-home or full-time buyers?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Both. With single-level living, 4 bedrooms including an office/flex room, generous storage, and an attached 2-car garage, The Powder Chalet is designed to work equally well for full-time mountain residents, second-home buyers, and remote-work-friendly lifestyle buyers in Teton Valley.',
-      },
-    },
-  ],
-}
-
 const specs = [
   { label: 'Home Name', value: 'The Powder Chalet' },
   { label: 'Address', value: '1230 Wind River Trail' },
   { label: 'Subdivision', value: 'Shoshoni Plains' },
-  { label: 'Location', value: 'Driggs, Idaho' },
-  { label: 'Lot Size', value: '0.33 acres' },
-  { label: 'Views', value: 'Tetons & Grand Teton' },
+  { label: 'Location', value: 'Driggs, Idaho 83422' },
+  { label: 'Lot Size', value: '0.33 acre corner lot' },
+  { label: 'Views', value: 'Teton views' },
   { label: 'Home Style', value: 'Mountain Modern' },
   { label: 'Finished Living Area', value: '2,270 sq ft' },
-  { label: 'Bedrooms', value: '4' },
-  { label: 'Bathrooms', value: '2.5' },
+  { label: 'Bedrooms', value: '4, including office/flex' },
+  { label: 'Bathrooms', value: '2 full, 1 half' },
   { label: 'Layout', value: 'Single-level' },
-  { label: 'Garage', value: '692 sq ft, 2-car attached' },
-  { label: 'Patio / Deck', value: '882 sq ft concrete' },
-  { label: 'Status', value: 'Coming Soon / Pre-Construction' },
+  { label: 'Garage', value: '680 sq ft, 2-car, 9 ft tall door' },
+  { label: 'Patio', value: '540 sq ft, part covered' },
+  { label: 'Hot Tub', value: 'Included' },
+  { label: 'Rentals', value: 'Short-term rentals permitted' },
+  { label: 'Status', value: 'Under construction' },
+  { label: 'Anticipated Completion', value: 'Spring 2027' },
 ]
 
 const features = [
-  'New mountain modern home in Driggs, Idaho',
-  'Mountain views of the Tetons and Grand Teton',
-  '0.33-acre lot in the Shoshoni Plains subdivision',
-  '2,270 sq ft of finished single-level living',
-  '4 bedrooms — including a 4th bedroom designed as office/flex room with closet',
-  '2.5 bathrooms',
-  'Open-concept kitchen, dining, and great room',
-  'Large kitchen island and walk-in pantry',
-  'Private primary suite with walk-in closet',
-  'Attached 2-car garage (692 sq ft)',
-  'Large laundry and mudroom',
-  'Winter/sports storage, lock-off storage, and snowmobile bench area',
-  '882 sq ft of expansive concrete patio/deck space',
-  'Warm wood siding, stone accents, and dark modern exterior finishes',
-  'Designed for full-time living, second-home use, or mountain lifestyle buyers',
+  '2,270 sq ft of single-level living in Shoshoni Plains',
+  '0.33-acre corner lot with Teton views',
+  '4 bedrooms, including a vaulted office/flex room with closet',
+  '2.5 bathrooms, with dual vanities in both full baths',
+  'Vaulted ceilings with exposed Douglas fir beams',
+  'Three-sided electric fireplace with timber mantel, bench, and plaster surround',
+  '8.5 ft kitchen island, two-tone slim Shaker cabinetry, and quartz countertops',
+  '33-inch Ruvati workstation sink and walk-in pantry',
+  'Primary suite with freestanding soaking tub, rain shower, and walk-in closet',
+  'Dedicated laundry/mudroom and owner’s lock-off closet',
+  '540 sq ft rear patio, part of it covered, with a three-panel glass slider',
+  'Hot tub included',
+  'Oversized 680 sq ft two-car garage with 9 ft tall door',
+  'Cedar-toned LP SmartSide siding with stone veneer accents',
+  'Andersen 100 Series windows and spray foam insulation',
+  'Heat pump heating and cooling, dual water heaters, and whole-home ERV',
+  'Premium LVP flooring',
+  'Short-term rentals permitted',
 ]
 
 const renderings = [
@@ -266,7 +193,7 @@ const whyDriggs = [
   },
   {
     title: 'Grand Targhee Access',
-    desc: 'Minutes from Grand Targhee Resort, known for deep powder, lighter crowds, and year-round mountain recreation.',
+    desc: 'About 11 miles from Grand Targhee Resort and close to the ski shuttle. Targhee is known for deep powder, lighter crowds, and year-round mountain recreation.',
   },
   {
     title: 'Four-Season Living',
@@ -281,23 +208,23 @@ const whyDriggs = [
     desc: 'A real mountain town with local character, growing amenities, and a welcoming community of full-time residents and second-home owners.',
   },
   {
-    title: 'Strong Investment Trajectory',
-    desc: 'Teton Valley has seen consistent interest from relocation buyers, second-home purchasers, and investors drawn to the combination of lifestyle and land value.',
+    title: 'Flexible Ownership',
+    desc: 'Live here full time, keep it as a second home, or rent it to guests when you are away. Short-term rentals are permitted, subject to applicable rules and approvals.',
   },
 ]
 
 const faqs = [
   {
     q: 'Is The Powder Chalet available for purchase?',
-    a: 'Yes. The Powder Chalet at 1230 Wind River Trail is a new 4-bedroom mountain modern home in Shoshoni Plains, Driggs, Idaho, currently in pre-construction. Grand Teton Builders is accepting buyer inquiries now. Contact us to learn about availability, pricing, and the build timeline.',
+    a: 'Yes. The Powder Chalet at 1230 Wind River Trail is a new 4-bedroom mountain modern home in Shoshoni Plains, Driggs, Idaho. It is under construction, with completion anticipated in spring 2027. Request the info packet on this page for pricing, the floor plan, and full details.',
   },
   {
     q: 'How big is The Powder Chalet and what is the floor plan?',
-    a: 'The Powder Chalet offers 2,270 sq ft of finished single-level living with 4 bedrooms and 2.5 bathrooms, including an open great room, dining area, kitchen with large island and walk-in pantry, a primary suite with walk-in closet, two additional bedrooms in a separate wing, and a 4th bedroom designed as a flexible office or guest room with closet. The home also includes a 692 sq ft attached 2-car garage and 882 sq ft of concrete patio/deck space. The home sits on a 0.33-acre lot with views of the Tetons and Grand Teton.',
+    a: 'The Powder Chalet offers 2,270 sq ft of finished single-level living with 4 bedrooms and 2.5 bathrooms, including a vaulted great room, dining area, kitchen with an 8.5 ft island and walk-in pantry, a primary suite with walk-in closet, two additional bedrooms in a separate wing, and a 4th bedroom designed as a flexible office or guest room with closet. The home also includes a 680 sq ft attached 2-car garage with a 9 ft tall door and a 540 sq ft rear patio, part of it covered. It sits on a 0.33-acre corner lot with Teton views.',
   },
   {
     q: 'Can I select finishes or make changes to the home?',
-    a: 'Because The Powder Chalet is currently in pre-construction, early buyers may have the opportunity to participate in certain finish selections and customization. Contact Grand Teton Builders to discuss what is possible based on the current build timeline.',
+    a: 'The Powder Chalet is already under construction with a coordinated set of designer finishes, which are described in the info packet. Contact Grand Teton Builders to ask whether any selections are still open.',
   },
   {
     q: 'Is The Powder Chalet a custom home or a spec home?',
@@ -305,17 +232,28 @@ const faqs = [
   },
   {
     q: 'Where is The Powder Chalet located?',
-    a: 'The Powder Chalet is located at 1230 Wind River Trail in the Shoshoni Plains subdivision in Driggs, Idaho, in the heart of Teton Valley. The 0.33-acre property offers mountain views of the Tetons and Grand Teton, with easy access to Grand Targhee Resort, Jackson Hole, and four-season mountain recreation.',
+    a: 'The Powder Chalet is located at 1230 Wind River Trail in the Shoshoni Plains subdivision in Driggs, Idaho, in the heart of Teton Valley. The 0.33-acre corner lot offers Teton views, with easy access to Grand Targhee Resort, Jackson Hole, and four-season mountain recreation.',
   },
   {
     q: 'Can I schedule a private tour or site visit?',
-    a: 'Yes. We welcome qualified buyers to schedule site visits and private conversations about The Powder Chalet. Call 208-262-3669 or email Hello@grandtetonbuilders.com to arrange a visit.',
+    a: 'Yes. We welcome qualified buyers to schedule site visits and private conversations about The Powder Chalet. Call 208-262-3669 or email Hello@grandtetonbuilders.com to arrange a visit. The home is under construction, so every visit is accompanied.',
   },
   {
     q: 'Is The Powder Chalet a good fit for second-home or full-time buyers?',
     a: 'Both. With single-level living, 4 bedrooms including an office/flex room, generous storage, and an attached 2-car garage, The Powder Chalet is designed to work equally well for full-time mountain residents, second-home buyers, and remote-work-friendly lifestyle buyers in Teton Valley.',
   },
 ]
+
+// Built from the visible FAQs so search engines and buyers see the same answers
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map(({ q, a }) => ({
+    '@type': 'Question',
+    name: q,
+    acceptedAnswer: { '@type': 'Answer', text: a },
+  })),
+}
 
 export default function DriggsHomePage() {
   return (
@@ -334,19 +272,19 @@ export default function DriggsHomePage() {
           aria-label="The Powder Chalet hero"
         >
           <div className="hero-content">
-            <p className="hero-eyebrow">Coming Soon &mdash; 1230 Wind River Trail</p>
+            <p className="hero-eyebrow">Under Construction &mdash; 1230 Wind River Trail</p>
             <h1>
               The Powder Chalet<br />
               in <em>Driggs, Idaho</em>
             </h1>
             <p>
               A new 4-bedroom mountain modern home with 2,270 sq ft of single-level
-              living, 2.5 baths, attached 2-car garage, and expansive patio &mdash;
+              living, 2.5 baths, oversized 2-car garage, and hot tub included &mdash;
               designed for refined Teton Valley living.
             </p>
             <div className="hero-actions">
               <a href="#inquiry" className="btn-primary">
-                Inquire About The Powder Chalet
+                Get the Info Packet
               </a>
               <a href="#details" className="btn-outline">
                 View Property Details
@@ -431,9 +369,9 @@ export default function DriggsHomePage() {
               <p className="section-sub" style={{ maxWidth: '100%', marginBottom: 24 }}>
                 Welcome to The Powder Chalet at 1230 Wind River Trail &mdash; a new
                 4-bedroom mountain modern home designed for comfortable year-round
-                living in Driggs, Idaho. Sited on a 0.33-acre lot with mountain
-                views of the Tetons and Grand Teton, the home features warm
-                vertical wood siding, dark modern accents, stone detailing,
+                living in Driggs, Idaho. Sited on a 0.33-acre corner lot with Teton
+                views, the home features cedar-toned LP SmartSide siding, black
+                board-and-batten accents, stone veneer,
                 black-framed windows, and a low-profile roofline that creates a
                 refined Teton Valley look &mdash; both contemporary and rooted in
                 its mountain setting.
@@ -448,11 +386,11 @@ export default function DriggsHomePage() {
                   marginBottom: 20,
                 }}
               >
-                Inside, the floor plan centers around an open great room, dining area, and
-                kitchen, creating a spacious main living area designed for gathering,
-                entertaining, and everyday comfort. The kitchen includes a large island
-                layout and walk-in pantry, while the adjoining dining and great room spaces
-                connect naturally to the rear patio.
+                Inside, the floor plan centers around a vaulted great room with exposed Douglas
+                fir beams and a three-sided electric fireplace, open to the dining area and
+                kitchen. The kitchen includes an 8.5 ft island, two-tone slim Shaker cabinetry,
+                quartz countertops, and a walk-in pantry, and a three-panel glass slider
+                connects the living space to the rear patio.
               </p>
               <p
                 style={{
@@ -464,8 +402,8 @@ export default function DriggsHomePage() {
                   marginBottom: 20,
                 }}
               >
-                The private primary suite includes a generous bedroom, walk-in closet, and
-                spacious primary bath. Two additional bedrooms sit in a separate wing of
+                The private primary suite includes a walk-in closet and a spa-style bath with a
+                freestanding soaking tub, rain shower, and dual vanity. Two additional bedrooms sit in a separate wing of
                 the home, creating practical separation for family or guests. The fourth
                 bedroom includes a closet and is designed as a flexible office/bedroom
                 space, making it ideal for remote work, guest use, a bunk room, hobby room,
@@ -481,10 +419,10 @@ export default function DriggsHomePage() {
                 }}
               >
                 Built with mountain living in mind, The Powder Chalet also includes a
-                large laundry/mudroom, winter/sports storage, lock-off storage, a
-                snowmobile bench area, and an attached two-car garage. The expansive
-                patio space creates room for outdoor dining, relaxing, and enjoying the
-                surrounding Teton Valley lifestyle.
+                dedicated laundry/mudroom, an owner&rsquo;s lock-off closet, and an oversized
+                680 sq ft two-car garage with a 9 ft tall door for lifted trucks, vans, and
+                roof racks. The 540 sq ft rear patio, part of it covered, has room for outdoor
+                dining and the included hot tub.
               </p>
             </div>
             <div>
@@ -515,7 +453,8 @@ export default function DriggsHomePage() {
           </h2>
           <p className="section-sub" style={{ color: 'rgba(231,224,210,0.6)' }}>
             Architectural renderings of the new 4-bedroom mountain modern home at
-            1230 Wind River Trail, Driggs, Idaho.
+            1230 Wind River Trail, Driggs, Idaho. Furniture, decor and landscaping
+            shown are illustrative and not included.
           </p>
           <div
             style={{
