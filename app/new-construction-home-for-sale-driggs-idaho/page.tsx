@@ -361,12 +361,13 @@ export default function DriggsHomePage() {
           style={{ background: 'var(--snowfield)', padding: '96px 5vw' }}
           aria-labelledby="description-heading"
         >
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 64, alignItems: 'start' }}>
+          <div className="home-about">
             <div>
               <p className="section-eyebrow">About The Powder Chalet</p>
               <h2 className="section-title" id="description-heading">
                 A New 4-Bedroom Mountain Modern Home Built for Teton Valley Living
               </h2>
+              <div className="home-about-copy">
               <p className="section-sub" style={{ maxWidth: '100%', marginBottom: 24 }}>
                 Welcome to The Powder Chalet at 1230 Wind River Trail &mdash; a new
                 4-bedroom mountain modern home designed for comfortable year-round
@@ -425,14 +426,15 @@ export default function DriggsHomePage() {
                 roof racks. The rear patio, 240 sq ft covered and 360 sq ft uncovered, has room for outdoor
                 dining and the included hot tub.
               </p>
+              </div>
             </div>
-            <div>
+            <div className="home-about-img">
               <Image
                 src="/powder-chalet-driggs-idaho-home-for-sale-front-porch-stone-accents-rendering-1-1.png"
                 alt="The Powder Chalet — rendering of the new 4-bedroom mountain modern home at 1230 Wind River Trail in Driggs, Idaho at sunset"
                 width={1254}
                 height={1254}
-                style={{ width: '100%', height: 'auto', display: 'block' }}
+                sizes="(max-width: 1500px) 100vw, 50vw"
                 loading="lazy"
               />
             </div>
